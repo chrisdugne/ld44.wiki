@@ -1,9 +1,9 @@
-1 - 1501 - thib
-2 - 1392 - chris
-3 - 1319 - yo
-3 - 1243 - @neowedge
-4 - 1224 - cerise
-5 - 1213 - jeo
-6 - 1114 - godu
-7 - 1110 - @marcus-gambit
-8 - 1073 - @wassim
+- 1 - 1501 - thib
+- 2 - 1392 - chris
+- 3 - 1319 - yo
+- 3 - 1243 - @neowedge
+- 4 - 1224 - cerise
+- 5 - 1213 - jeo
+- 6 - 1114 - godu
+- 7 - 1110 - @marcus-gambit
+- 8 - 1073 - @wassim
